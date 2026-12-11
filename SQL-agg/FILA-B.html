@@ -655,7 +655,7 @@
                 level: "Intermedio",
                 pointsTotal: "1.5 pt",
                 breakdown: "LEFT JOIN/ON 0.6 | GROUP BY/Filtri 0.6 | SELECT/Alias 0.3",
-                text: "Calcolare per ciascun corriere (visualizzando nome_corriere e tipo_mezzo dalla tabella CORRIERI) il numero di spedizioni prese in carico e la data della spedizione più recente (MAX(data_spedizione)). Raggruppare ed includere anche i corrieri a cui non è stata ancora assegnata alcuna spedizione.",
+                text: "Calcolare per ciascun corriere (visualizzando nome_corriere e tipo_mezzo dalla tabella CORRIERI) il numero di spedizioni associate e la data della spedizione più recente (MAX(data_spedizione)). Raggruppare ed includere anche i corrieri a cui non è stata ancora assegnata alcuna spedizione.",
                 userQuery: ""
             },
             {
@@ -673,7 +673,7 @@
                 level: "Elevato",
                 pointsTotal: "2.0 pt",
                 breakdown: "JOIN/ON 0.8 | GROUP BY/HAVING 0.8 | SELECT/Alias 0.4",
-                text: "Raggruppare i pacchi in base al corriere che ha preso in carico la relativa spedizione (tramite giunzione tra CORRIERI, SPEDIZIONI e PACCHI). Selezionare il nome_corriere, il peso medio dei pacchi trasportati e il valore dichiarato totale gestito dal corriere, mostrando unicamente i corrieri che registrano un valore dichiarato totale superiore a 1.000 €.",
+                text: "Collegare i pacchi in base al corriere che ha preso in carico la relativa spedizione (tramite JOIN tra CORRIERI, SPEDIZIONI e PACCHI). Selezionare il nome_corriere, il peso medio dei pacchi trasportati e il valore dichiarato totale dei pacchi, mostrando unicamente i corrieri che registrano un valore dichiarato totale superiore a 1.000 €",
                 userQuery: ""
             },
             {
@@ -682,7 +682,7 @@
                 level: "Elevato",
                 pointsTotal: "2.0 pt",
                 breakdown: "JOIN/ON 0.8 | GROUP BY/HAVING 0.8 | SELECT/Alias 0.4",
-                text: "Per ciascuna citta_partenza del mittente e per ciascun tipo_mezzo del corriere impiegato, calcolare il numero totale di pacchi spediti e il peso massimo registrato (MAX(peso_kg)). Mostrare unicamente le combinazioni città/mezzo che contano complessivamente più di 1 pacco trasportato.",
+                text: "Selezionare la citta_partenza del mittente, il tipo_mezzo del corriere impiegato e calcolare il numero totale di pacchi spediti e il peso massimo registrato (MAX(peso_kg)). Mostrare unicamente le combinazioni città/mezzo che contano complessivamente più di 1 pacco trasportato.",
                 userQuery: ""
             }
         ];
